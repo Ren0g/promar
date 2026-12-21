@@ -25,7 +25,7 @@ export default function Footer() {
           <Link href="/o-nama">O nama</Link>
           <Link href="/kontakt">Kontakt</Link>
           <a href="/cjenik-promar.pdf" target="_blank" rel="noopener noreferrer">Kompletan cjenik (PDF)</a>
-          <a href="/11734137997_ZA_SVA_PRODAJNA_MJESTA_USLUGE_0001_20261116_1832.csv" download>Objava cjenika (CSV)</a>
+          <a href="/98344242_usluzni-obrt_Velika-Gorica-Kurilovecka-152_U01_usluge_1_20261116_1832.csv" download>Objava cjenika (CSV)</a>
         </div>
       </div>
 
